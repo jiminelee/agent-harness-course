@@ -10,6 +10,13 @@ book:
   repo-url: https://github.com/jiminelee/agent-harness-course
   repo-subdir: book
   repo-actions: [source, issue]
+  sidebar:
+    tools:
+      - icon: linkedin
+        text: LinkedIn
+        href: https://www.linkedin.com/in/jiminlee-ai/
+        target: _blank
+        rel: noopener
   page-footer:
     center: "© 2026 Jimin Lee · Released under the [MIT License](https://github.com/jiminelee/agent-harness-course/blob/main/LICENSE)"
   chapters:
@@ -55,4 +62,6 @@ format:
       dark: darkly
     toc: true
     code-copy: true
-    include-after-body: _mermaid.html
+    include-after-body:
+      - _mermaid.html
+      - _github-profile.html
