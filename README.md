@@ -6,6 +6,8 @@ production-shaped agent harness with tools, memory management, planning,
 error recovery, guardrails, observability, multi-agent orchestration, and
 a packaged reusable library, followed by external tool integration through MCP.
 
+> **Companion Book:** Prefer a step-by-step guided read? Check out [*Build Your Own Agent Harness*](https://blog.jiminl.com/books/agent-harness-course/) — a beginner-friendly companion book that walks through every module, explains the design decisions, shows real model outputs, and helps when you get stuck. (Source Markdown lives in [`book/`](book/).)
+
 ## Who this is for
 
 You already know Python and have called an LLM API before (OpenAI,
